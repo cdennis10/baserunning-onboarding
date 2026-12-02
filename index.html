@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="form-action 'none'; object-src 'none'; base-uri 'none'"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="color-scheme" content="dark">
+  <title>Private onboarding</title>
+  <link rel="stylesheet" href="access.css"><script defer src="unlock.js"></script>
+</head>
+<body class="locked">
+  <main class="entrance">
+    <h1>Baserunning onboarding</h1>
+    <form id="unlock" method="post">
+      <label for="passcode">Team passcode</label>
+      <input id="passcode" inputmode="numeric" type="password" autocomplete="current-password" autocapitalize="off" spellcheck="false" required>
+      <button type="submit">Enter site</button>
+    </form>
+    <p id="access-message" role="status" aria-live="polite"></p>
+    <noscript>Enable JavaScript to open the private site.</noscript>
+  </main>
+</body>
+</html>

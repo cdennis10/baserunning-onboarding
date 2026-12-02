@@ -1,0 +1,11 @@
+* { box-sizing: border-box; }
+body.locked { margin: 0; min-height: 100vh; min-height: 100svh; display: grid; place-items: center; padding: 24px; background: #091321; color: #f3f6fa; font-family: "Segoe UI", Arial, sans-serif; }
+.entrance { width: min(100%, 390px); border-top: 4px solid #e73650; padding: 28px 0; }
+.entrance h1 { margin: 0 0 30px; font-size: clamp(30px, 6vw, 42px); line-height: 1.04; letter-spacing: -0.045em; }
+.entrance label { display: block; margin-bottom: 8px; font-weight: 650; }
+.entrance input,.entrance button { width: 100%; min-height: 48px; border-radius: 4px; font: inherit; }
+.entrance input { background: #101f33; border: 1px solid #72849b; color: white; padding: 10px 12px; }
+.entrance button { margin-top: 14px; background: #204d98; color: white; border: 1px solid #527fba; font-weight: 700; cursor: pointer; }
+.entrance button:disabled { cursor: wait; opacity: .75; }
+.entrance :focus-visible { outline: 3px solid #ffca66; outline-offset: 3px; }
+#access-message { color: #d1ddeb; font-size: 15px; line-height: 1.5; min-height: 1.5em; }
