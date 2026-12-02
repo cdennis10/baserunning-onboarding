@@ -109,7 +109,7 @@
     history.replaceState({onboardingAccess:linkKey},'',root.href+initialRoute);
     window.addEventListener('hashchange',keepRoute);
     window.addEventListener('pagehide',keepRoute);
-    window.onboardingWeb = {mediaBase:base.href, lock, copyLink:()=>navigator.clipboard.writeText(shareURL)};
+    window.onboardingWeb = {mediaBase:base.href, copyLink:()=>navigator.clipboard.writeText(shareURL)};
     for (const script of layout.head.querySelectorAll('script[src]')) await loadScript(new URL(script.getAttribute('src'),base).href);
     document.addEventListener('click', async event => {
       const link = event.target.closest?.('a[download]');
